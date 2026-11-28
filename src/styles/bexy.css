@@ -94,6 +94,10 @@ h1, h2, h3, h4, .heading-style { letter-spacing: -0.025em; }
 /* Header */
 .site-header { background: rgba(7, 8, 13, 0.72); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); border-bottom: 1px solid var(--border); }
 .site-header.is-scrolled { background: rgba(7, 8, 13, 0.88); box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4); }
+/* A backdrop-filter on the header becomes the containing block of the fixed mobile menu and clips it
+   to the header's height (seen on iPhone). While the menu is open: no filter, solid background. */
+.site-header.menu-open, .site-header.menu-open.is-scrolled { backdrop-filter: none; -webkit-backdrop-filter: none; background: #07080d; }
+.mobile-menu { background: #07080d; }
 .logo__img { display: block; height: 46px; width: auto; filter: drop-shadow(0 4px 18px rgba(0, 213, 241, 0.25)); transition: filter 0.25s, transform 0.25s; }
 .logo:hover .logo__img { filter: drop-shadow(0 6px 22px rgba(0, 213, 241, 0.45)); transform: translateY(-1px); }
 .site-footer .logo__img { height: 42px; }
