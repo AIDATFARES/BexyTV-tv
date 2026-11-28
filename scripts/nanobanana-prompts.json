@@ -1,0 +1,8 @@
+{
+  "style": "Premium streaming-technology art direction for the BexyTV brand. Near-black background (#07080d), cool cyan (#6ee7ff) and soft violet (#a78bfa) ambient light with a hint of pink (#f472b6), glassy surfaces, gentle bloom, clean modern composition, photorealistic quality. No text, no logos, no watermarks, no brand marks, no recognisable people, no copyrighted characters, no league or broadcaster branding, no real TV programmes on screens (use abstract coloured UI tiles instead).",
+  "images": [
+    { "out": "public/images/sections/bexytv-family-night.webp", "width": 1024, "height": 1024, "prompt": "A family relaxing on a large grey sofa in a warmly lit living room at night, watching a big wall-mounted TV that shows an abstract colourful streaming interface, popcorn bowl on a blanket, cyan LED backlight behind the TV." },
+    { "out": "public/images/sections/bexytv-multiscreen-desk.webp", "width": 1024, "height": 1024, "prompt": "A clean white desk in a bright modern room with a monitor, a laptop and a phone on a stand, all showing the same abstract tile-based streaming interface in dark mode." },
+    { "out": "public/images/blog/bexytv-plan-guide.webp", "width": 1200, "height": 800, "prompt": "Two people on a sofa cheering at a generic football match on a very large wall-mounted TV with cyan ambient backlight, modern apartment at night, no team crests or sponsor logos." }
+  ]
+}
