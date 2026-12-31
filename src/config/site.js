@@ -32,9 +32,9 @@ export const site = {
   themeColor: '#07080d',
 
   contact: {
-    whatsappDisplay: '+44 7882 781998',
-    whatsappE164: '+447882781998',
-    whatsappDigits: '447882781998',
+    whatsappDisplay: '+213 552 069 874',
+    whatsappE164: '+213552069874',
+    whatsappDigits: '213552069874',
     email: null, // add a real support mailbox when one exists
   },
 

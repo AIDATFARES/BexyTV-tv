@@ -482,7 +482,7 @@ legend:focus-visible { outline: 2px solid var(--acc); outline-offset: 4px; }
   display: inline-flex; align-items: center; gap: 6px;
   padding: 4px 10px; border-radius: var(--r-pill);
   background: rgba(7, 8, 13, 0.82); backdrop-filter: blur(6px);
-  color: var(--acc); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase;
+  color: var(--acc); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase;
 }
 .showcase-card__dot { width: 7px; height: 7px; border-radius: 50%; background: #3ee07c; box-shadow: 0 0 0 3px rgba(62, 224, 124, 0.2); }
 .showcase-card__body { display: flex; flex-direction: column; flex: 1; padding: 18px 20px 16px; }
