@@ -122,6 +122,42 @@ const deviceGuides = {
       { q: '“Authentication failed” on screen', a: 'Make sure the MAC address you sent matches the sticker exactly and the portal URL has no typing errors, then restart. The [login guide](/blog/xtream-codes-vs-m3u/) explains how portals work.' },
     ],
   },
+  formuler: {
+    noAppNeeded: true,
+    intro:
+      'Formuler boxes are built for this kind of service, so there is nothing to install. Z8, Z10 and Z11 models ship with the MYTVOnline player already on the home screen: you add your BexyTV [portal or playlist](/blog/xtream-codes-vs-m3u/) once and the channels, films and [TV guide](/blog/iptv-tv-guide-epg/) load straight into it.',
+    requirements: ['A Formuler Z8, Z10, Z11 or similar box connected to your TV and the internet', 'Your BexyTV login, portal address or playlist link from support'],
+    steps: [
+      { title: 'Open MYTVOnline', body: 'Switch the box on and start MYTVOnline from the home screen. Older boxes may call it MYTVOnline 2 or 3; the steps are the same on each version.' },
+      { title: 'Add a new playlist or portal', body: 'Go to Settings → Playlists (on some versions, Manage portals) and choose Add. Give it the name BexyTV so you can find it again later.' },
+      { title: 'Enter what support sent you', body: 'Pick the type that matches your details: an Xtream Codes login (server address, username, password), a single M3U link, or a portal URL. Type every character exactly, including http:// and the port number.' },
+      { title: 'Save and load the list', body: 'Press Save, then open the playlist. The box downloads the channel list and the guide, which takes a minute the first time.' },
+      firstLoadStep,
+    ],
+    troubleshooting: [
+      { q: 'MYTVOnline says the playlist is empty', a: 'Reopen the playlist entry and check the link for a missing character or a space at the end. If the details look right, ask [support](/contact/) to confirm the plan is active and which login type your box should use.' },
+      { q: 'The picture is sharp but the sound drops out', a: 'In the box settings set the audio output to PCM or Stereo instead of passthrough. Some receivers and soundbars cannot decode every format a live channel carries.' },
+      { q: 'The remote is slow or the menu stutters', a: 'Restart the box from the power menu rather than pulling the plug, and connect it by Ethernet if you can. Our [buffering guide](/blog/stop-iptv-buffering/) covers the network side.' },
+    ],
+  },
+  enigma2: {
+    noAppNeeded: true,
+    intro:
+      'Enigma2 receivers such as Zgemma, Vu+ and Octagon take a different route: instead of an app, you paste your BexyTV [playlist link](/blog/xtream-codes-vs-m3u/) into the box’s web interface from a computer or phone on the same network. The channels then appear in the normal channel list, next to anything you already receive by satellite or aerial.',
+    requirements: ['An Enigma2 receiver (Zgemma, Vu+, Octagon or similar) connected to your network', 'A computer, phone or tablet on the same network', 'Your BexyTV M3U playlist link from support'],
+    steps: [
+      { title: 'Find the box’s IP address', body: 'On the receiver open Menu → Setup → System → Network and note the IP address, which usually looks like 192.168.1.20.' },
+      { title: 'Open the web interface', body: 'On your computer or phone type that IP address into a browser. The receiver’s control page opens, with no login on most boxes.' },
+      { title: 'Upload the BexyTV playlist', body: 'Go to the bouquet or playlist section of the web interface and add the M3U link support sent you. On some images the option sits under Tools or Plugins instead.' },
+      { title: 'Reload the channel list', body: 'Choose Reload bouquets (or restart the GUI) so the receiver rebuilds its list. The BexyTV channels then show up as a new bouquet on the TV.' },
+      firstLoadStep,
+    ],
+    troubleshooting: [
+      { q: 'The web interface will not open', a: 'Check that the computer and the receiver are on the same network, and type the address on its own without www. If the page still refuses, restart the receiver and read the IP address again; it can change after a restart.' },
+      { q: 'The new bouquet is missing from the TV', a: 'Reload the bouquets once more, then press the blue or Bouquet button on the remote to cycle through the lists. Some images hide new bouquets until the GUI restarts.' },
+      { q: 'Channels open slowly compared with satellite', a: 'That is normal on a receiver of this kind: it has to open a network stream rather than tune a transponder. An Ethernet cable and a restart of the router make the biggest difference.' },
+    ],
+  },
   iphone: {
     intro: 'With a player from the App Store, BexyTV goes wherever your iPhone or iPad goes: the kitchen, the garden, a hotel room. At home it pairs nicely with [Apple TV](/installation/apple-tv/).',
     requirements: ['An iPhone or iPad on a recent version of iOS or iPadOS'],
@@ -198,7 +234,10 @@ export const guides = devices
       device: d,
       title: `How to install IPTV on ${d.name}`,
       intro: g.intro,
-      requirements: [...sharedRequirements, ...g.requirements],
+      requirements: [
+        ...(g.noAppNeeded ? sharedRequirements.filter((r) => !r.includes('one player app')) : sharedRequirements),
+        ...g.requirements,
+      ],
       steps: g.steps,
       troubleshooting: [...g.troubleshooting, ...sharedFixes],
       faq: [

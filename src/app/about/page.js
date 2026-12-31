@@ -30,7 +30,7 @@ export default function AboutPage() {
         breadcrumbs={crumbs}
         eyebrow="About us"
         title="About BexyTV"
-        lead="BexyTV (also written Bexy TV) is an [IPTV service](/features/) for people who want live TV, sport and films without a cable contract, and without needing to be a tech expert to get there."
+        lead="BexyTV is an [IPTV service](/features/) for people who want live TV, sport and films without a cable contract, and without needing to be a tech expert to get there."
       />
 
       <section className="section">
@@ -44,6 +44,10 @@ export default function AboutPage() {
             <h2>What BexyTV does</h2>
             <p>
               BexyTV delivers live channels and an on-demand library over your home internet, in up to 4K. There is no dish to fit and no box to rent: you install a player app on a <Link href="/devices/">device you already have</Link>, enter the login we send, and the channels appear, sorted by country and category.
+            </p>
+            <h2>About the name</h2>
+            <p>
+              We write it as one word, BexyTV, and that is the spelling on the logo and on every page. Plenty of viewers say Bexy TV out loud and search for it that way, and some look for the domain, BexyTV.tv. All three lead to the same service and the same team.
             </p>
             <h2>Why it exists</h2>
             <p>

@@ -114,11 +114,12 @@ export default function OrderForm() {
                 <span className="option__title">{d.short}</span>
               </label>
             ))}
-            <label className="option">
-              <input type="radio" name="deviceType" value="Other device" checked={deviceType === 'Other device'} onChange={() => setDeviceType('Other device')} />
-              <span className="option__title">Other</span>
-            </label>
           </div>
+          <label className="option option--wide">
+            <input type="radio" name="deviceType" value="Other device" checked={deviceType === 'Other device'} onChange={() => setDeviceType('Other device')} />
+            <span className="option__title">Another device</span>
+            <span className="option__sub">Tell us what you use and support will name the right player</span>
+          </label>
           {errors.deviceType && <p id="order-device-err" className="field__error" style={{ marginTop: 12 }}>{errors.deviceType}</p>}
         </fieldset>
 

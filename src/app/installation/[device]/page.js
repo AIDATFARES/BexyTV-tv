@@ -20,12 +20,14 @@ const guideMeta = {
   "iphone": "BexyTV on iPhone & iPad: install a player from the App Store, sign in and take live channels and your favourite series wherever you go. Easy steps, 24/7 help.",
   "android": "BexyTV on Android phones & tablets: install a player from Google Play, sign in and watch live TV, sport and films anywhere. Easy steps and 24/7 WhatsApp help.",
   "windows": "BexyTV on Windows PC: watch live TV and 4K films on your laptop or desktop with a player app or VLC. Clear install steps, login help and 24/7 WhatsApp support.",
-  "mac": "BexyTV on Mac: turn your MacBook or iMac into a TV with live channels and 200,000+ movies & series. Simple install steps, login help and 24/7 WhatsApp support."
+  "mac": "BexyTV on Mac: turn your MacBook or iMac into a TV with live channels and 200,000+ movies & series. Simple install steps, login help and 24/7 WhatsApp support.",
+  "formuler": "BexyTV on Formuler Z8, Z10 & Z11: nothing to install. Add your portal or playlist to MYTVOnline and the channels and TV guide load in minutes. 24/7 help.",
+  "enigma2": "BexyTV on Zgemma, Vu+ & Octagon: no app needed. Paste your playlist into the receiver’s web interface, reload the bouquets and watch. Clear steps, 24/7 help."
 };
 
 const guideTitle = (name) => {
   const long = `BexyTV | How to Install IPTV on ${name} – Easy Guide`;
-  return long.length <= 65 ? long : `BexyTV | How to Install IPTV on ${name}`;
+  return long.length <= 60 ? long : `BexyTV | How to Install IPTV on ${name}`;
 };
 
 export const dynamicParams = false;
